@@ -1,0 +1,21 @@
+{
+  "name": "jsa-10-hw",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "start": "parcel src/index.html",
+    "build": "parcel build src/index.html --public-url /JSA-10/",
+    "deploy": "npm run build && gh-pages -d dist -b deploy"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "gh-pages": "^6.3.0",
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "simple-notify": "^1.0.6"
+  }
+}

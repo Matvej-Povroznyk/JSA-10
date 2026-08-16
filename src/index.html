@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JSA-10: Asynchrony</title>
+    <style>
+      #box {
+        width: 50px;
+        height: 50px;
+        background: red;
+        position: absolute;
+      }
+    </style>
+  </head>
+  <body>
+    <p data-count></p>
+    <div id="box"></div>
+
+    <div data-gamearea></div>
+    <p>
+      <span data-score>0</span>
+    </p>
+
+    <input type="number" data-input placeholder="Enter seconds" />
+    <button data-btn>Start</button>
+
+    <script src="./js/index.js" type="module"></script>
+  </body>
+</html>
